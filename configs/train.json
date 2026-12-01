@@ -1,0 +1,20 @@
+{
+  "name": "RoboKata (DCA + SF + FI)",
+  "base_model": "Robbyant-Research/zero-wam-pretrain",
+  "base_model_revision": "7040c4195df216c900334ef62d5fdcf05c0601aa",
+  "weights": "gulucaptain/RoboKata",
+  "demo_views": 1,
+  "query_views": 2,
+  "demo_resize_hw": [224, 224],
+  "query_resize_hw": [224, 448],
+  "world_size": 4,
+  "batch_per_gpu": 16,
+  "epochs": 20,
+  "learning_rate": 0.00005,
+  "warmup_steps": 0,
+  "demo_dropout": 0.3,
+  "semantic_weight": 0.5,
+  "key_weight": 0.5,
+  "seed": 1,
+  "num_workers": 2
+}

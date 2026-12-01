@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-01",
+  "environment": {
+    "python": "3.12.15",
+    "platform": "Darwin",
+    "architecture": "arm64",
+    "dependencies": {
+      "torch": "2.9.0",
+      "numpy": "1.26.4",
+      "transformers": "4.55.2",
+      "diffusers": "0.36.0",
+      "accelerate": "1.15.0",
+      "h5py": "3.15.1",
+      "safetensors": "0.8.0"
+    }
+  },
+  "checks": {
+    "cpu_unit_and_integration_tests": {
+      "status": "passed",
+      "count": 24
+    },
+    "cli_help_imports": {
+      "status": "passed",
+      "count": 11
+    },
+    "python_and_shell_syntax": {
+      "status": "passed"
+    },
+    "source_publication_audit": {
+      "status": "passed",
+      "checks": [
+        "private paths",
+        "credential-like values",
+        "binary/model/data files",
+        "large files",
+        "local Markdown links"
+      ]
+    },
+    "public_model_contract": {
+      "status": "passed",
+      "repo": "gulucaptain/RoboKata",
+      "release_files": ["adapter.safetensors", "adapter_config.json", "normalization.json", "adapter.json"],
+      "adapter_sha256": "67c6efbdabe50fb8a8d5f8dfa363c54e133b1afe8583b3670ad096d34fca36c7"
+    },
+    "empty_text_asset_download": {
+      "status": "passed",
+      "pinned_git_blob": "5b530130b55229be5484bddaf32d3d7194473451"
+    },
+    "full_cuda_training": {
+      "status": "not_run"
+    },
+    "full_cuda_inference": {
+      "status": "not_run"
+    },
+    "closed_loop_evaluation": {
+      "status": "not_run"
+    }
+  },
+  "notes": [
+    "Raw inference orchestration was tested with CPU stand-ins for DINO, VAE and GPU policy.",
+    "No server GPU operations were performed.",
+    "Differences between the training snapshot and release source are described in docs/RELEASE.md."
+  ]
+}
