@@ -3,7 +3,7 @@
 <h2><b>Watching the Demo, or Ignoring It?</b><br>Demonstration-Faithful In-Context Imitation for World Action Models</h2>
 
 <p>
-Haoyu Zhao<sup>1</sup>, Shanrui Xie<sup>1</sup>, Xingyao Lin<sup>2</sup>, Pin Tang<sup>3</sup>, Xudong Wang<sup>1</sup>, Guibin Zhang<sup>1</sup>, Yeying Jin<sup>1</sup>, Ziyi Ye<sup>2</sup>, Shuicheng Yan<sup>1</sup><br>
+Haoyu Zhao<sup>1</sup>, Shanrui Xie<sup>1</sup>, Xingyao Lin<sup>2</sup>, Pin Tang<sup>3</sup>, Xudong Wang<sup>1</sup>, Guibin Zhang<sup>1</sup>, </br> Yeying Jin<sup>1</sup>, Ziyi Ye<sup>2</sup>, Shuicheng Yan<sup>1</sup><br>
 <sup>1</sup> National University of Singapore &nbsp;·&nbsp; <sup>2</sup> Fudan University &middot; <sup>3</sup> Shanghai Jiao Tong University<br>
 </p>
 
