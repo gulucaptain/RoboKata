@@ -4,7 +4,7 @@
 
 <p>
 Haoyu Zhao<sup>1</sup>, Shanrui Xie<sup>1</sup>, Xingyao Lin<sup>2</sup>, Pin Tang<sup>3</sup>, Xudong Wang<sup>1</sup>, Guibin Zhang<sup>1</sup>, </br> Yeying Jin<sup>1</sup>, Ziyi Ye<sup>2</sup>, Shuicheng Yan<sup>1</sup><br>
-<sup>1</sup> National University of Singapore &nbsp;·&nbsp; <sup>2</sup> Fudan University &middot; <sup>3</sup> Shanghai Jiao Tong University<br>
+<sup>1</sup> NUS &nbsp;·&nbsp; <sup>2</sup> FDU &middot; <sup>3</sup> SJTU<br>
 </p>
 
 [![arXiv](https://img.shields.io/badge/arXiv-46586A?style=flat&logo=arxiv&logoColor=FF8A88)](https://arxiv.org/search/?query=Watching%20the%20Demo%2C%20or%20Ignoring%20It%3F%20Demonstration-Faithful%20In-Context%20Imitation%20for%20World%20Action%20Models&searchtype=title)
